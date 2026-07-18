@@ -1,168 +1,222 @@
-## Hi there 👋
-
-<!--
-README TEMPLATE — Personalized for Ofori Asare Benjamin (Kasben-madeit)
--->
-
-<!-- ====== TOP BANNER / HERO ====== -->
+<!-- README PROFILE — Ofori Asare Benjamin | Kasben-madeit -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&size=26&pause=1000&center=true&vCenter=true&width=800&lines=Hi%2C+I%E2%80%99m+Ofori+Asare+Benjamin+%E2%9C%8C%EF%B8%8F;Backend+Developer+%7C+ALX+ProDev+Learner;Building+reliable+APIs+%26+platforms" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&size=26&pause=1000&center=true&vCenter=true&width=850&lines=Hi%2C+I%E2%80%99m+Ofori+Asare+Benjamin+%F0%9F%91%8B;Python+Backend+Developer+%7C+Computer+Science+Student;Building+secure%2C+reliable+and+useful+software" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Kasben-madeit">
-    <img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Kasben--madeit-181717?logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/benjamin-ofori-asare-6195a2375/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Benjamin%20Ofori%20Asare-0A66C2?logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:boforiasare@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-informational" />
+    <img src="https://img.shields.io/badge/Email-boforiasare%40gmail.com-EA4335?logo=gmail&logoColor=white" />
   </a>
   <img src="https://img.shields.io/badge/Location-Ghana-efb100" />
-  <img src="https://img.shields.io/badge/Open%20to-Full--time%2FInternships-success" />
+  <img src="https://img.shields.io/badge/Open%20to-Internships-success" />
 </p>
 
-<!-- ====== VALUE PROP / ONE-LINER ====== -->
-
-<h2 align="center">I design and build fast, secure backends that make life easier.</h2>
+<h2 align="center">Computer Science student focused on Python backend development, APIs, databases, and secure software systems.</h2>
 
 <p align="center">
-  <em>ALX ProDev Backend learner · aspiring backend engineer (with an eye on cybersecurity) · focused on clean architecture, DX, and reliability.</em>
+  <em>Level 300 BSc Computer Science student · ALX Professional Foundations graduate · interested in backend engineering, IT support, and cybersecurity.</em>
 </p>
 
 ---
 
-<!-- ====== WHY / STORY ====== -->
+## 👨🏽‍💻 About Me
 
-<h3>Why I code</h3>
+I am **Ofori Asare Benjamin**, a Level 300 **BSc Computer Science** student at the **University of Cape Coast**.
 
-> Growing up, I was always curious about how software and devices worked. My first tech fix was unlocking my brother-in-law’s phone so he could make an important call—this gave me the confidence that I could solve problems through technology. Later, I resolved WhatsApp account issues for a family member, which deepened my passion. Today, I’m driven by a love for problem-solving, building backend systems, and exploring cybersecurity.
+I am interested in backend software development, cybersecurity, and practical technology solutions. I mainly work with **Python, Django, REST APIs, databases, Git, Linux, and Java-based systems**. I enjoy building systems that solve real problems, especially projects involving authentication, user management, databases, admin dashboards, and deployment workflows.
 
-* 🎯 <strong>Career goal:</strong> Become a high-impact backend developer; later specialize at the intersection of backend & cybersecurity.
-* 🤝 <strong>What I build:</strong> Practical tools & services that improve everyday workflows and human experiences.
-
----
-
-<!-- ====== CORE SKILLS & TOOLS ====== -->
-
-<h3>Tech I use</h3>
-
-**Languages:** Python · JavaScript · Bash · SQL
-
-**Backend / Frameworks:** Django · FastAPI · Node.js/Express · REST · GraphQL
-
-**Databases:** PostgreSQL · MySQL · SQLite · Redis
-
-**Cloud & DevOps:** Docker · GitHub Actions · Nginx · Linux · CI/CD
-
-**Security Interests:** AuthN/Z · OWASP Top 10 · Secrets management · Secure headers
-
-**Other:** Testing (Pytest/UnitTest) · API design · Documentation-first · Observability
+My goal is to become a strong backend developer and grow into secure software engineering.
 
 ---
 
-<h3>What I’m learning / building right now</h3>
+## 🚀 What I Do
 
-* 📚 ALX ProDev Backend: shell scripting, Linux, Git, Python, APIs, databases, and deployment.
-* 🧪 Strengthening test coverage and CI for personal projects.
-* 🔐 Exploring practical security hardening for small services (rate limiting, content security policy, input validation).
-
----
-
-<!-- ====== IMPACT HIGHLIGHTS ====== -->
-
-<h3>Selected impact</h3>
-
-* ⚙️ **MTN Data Clone Site** (In Progress): a simulation platform mimicking telecom bundle purchases; backend logic functional with ongoing UI/feature improvements.
-
-* 🏠 **Hostel Website** (In Progress): a booking system for student hostels with backend API and React frontend under development.
-
-* 📈 Learning-focused repos on Git, Python, and shell scripting with clear documentation and test cases.
+- Build backend applications using Python, Django, and REST APIs.
+- Work with databases such as MySQL and SQLite.
+- Contribute to team-based software projects using Git and GitHub.
+- Develop systems with authentication, admin features, and user workflows.
+- Explore cybersecurity fundamentals, networking, and secure API design.
+- Provide practical IT support and troubleshooting for real users.
 
 ---
 
-<!-- ====== FEATURED PROJECTS ====== -->
+## 🧰 Tech Stack
 
-<h3>Featured projects</h3>
+**Core Language:**  
+Python
 
-<table>
-  <tr>
-    <td>
-      <h4><a href="https://github.com/Kasben-madeit/mtn-data-clone">MTN Data Clone Site</a></h4>
-      <p>A mock telecom data bundle purchase system with backend logic to simulate MTN bundle services.</p>
-      <ul>
-        <li>Stack: Python, Django, SQLite</li>
-        <li>Highlights: Authentication, bundle logic, API endpoints</li>
-      </ul>
-      <img src="##" alt="Pinned Repo 1"/>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h4><a href="##">Hostel Website</a></h4>
-      <p>Platform to list and book student hostels on campus with backend API integration.</p>
-      <ul>
-        <li>Stack: Django, React, PostgreSQL</li>
-        <li>Highlights: Booking system, authentication, admin dashboard</li>
-      </ul>
-      <img src="##" alt="Pinned Repo 2"/>
-    </td>
-  </tr>
-</table>
+**Programming Languages:**  
+Python · JavaScript · Java · C++ · SQL · HTML5 · CSS3
+
+**Backend & APIs:**  
+Django · REST APIs · Spring Boot
+
+**Frontend:**  
+HTML5 · CSS3 · React basics · JavaFX UI
+
+**Databases:**  
+MySQL · SQLite
+
+**Tools & Platforms:**  
+Git · GitHub · VS Code · Postman · Maven · Linux Command Line
+
+**Technical Knowledge:**  
+IP Addressing · Subnetting · DHCP · DNS · Operating Systems · Cybersecurity Fundamentals · Debugging · Technical Support
+
+**Other Tools:**  
+Arduino · Microsoft Office · Adobe Premiere Pro
 
 ---
 
-<!-- ====== EXPERIENCE / EDUCATION ====== -->
+## 📚 Currently Learning
 
-<h3>Experience & education</h3>
-
-* <strong>ALX ProDev — Backend Engineering</strong> · 2025 – Present
-  Rigorous hands-on projects across Linux, Git, networking, Python backends, DBs, and deployment.
-* <strong>University of Cape Coast (Level 300)</strong> — Computer Science
-* Freelance / personal projects focused on API design, data modeling, and DevOps.
-
----
-
-<!-- ====== CERTS / BADGES ====== -->
-
-<h3>Certificates</h3>
-
-* Udemy — Python for Everybody(Beginner) (Completed)
-* Udemy — Python for Everybody(Intermediate) (Completed)
-* ALX — Professional Foundations (Completed)
----
-
-<!-- ====== CONTRIBUTIONS / COMMUNITY ====== -->
-
-<h3>Open source & community</h3>
-
-* 🔧 Contributor: Shared debugging and Git/GitHub workflow help with peers.
-* 🧑🏽‍🏫 Mentored classmates on Python fundamentals and backend basics.
-* ✍🏾 Blog posts: <a href="https://sites.google.com/view/thebenjamins/home">My Portfolio & Writings</a>
+- Backend development with Python and Django
+- REST API design and database modeling
+- Git and GitHub workflows
+- Deployment and Linux command-line tools
+- Cybersecurity fundamentals for web applications
+- Building maintainable backend logic for real-world systems
 
 ---
 
-<!-- ====== STATS ====== -->
+## 🌟 Featured Projects
 
-<h3>Activity & stats</h3>
+### 🏠 Hostel Booking System — Ongoing
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kasben-madeit&show_icons=true&include_all_commits=true&count_private=true" alt="Stats"/>
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Kasben-madeit" alt="Streak"/>
+A hostel accommodation platform for managing hostel listings, user accounts, booking requests, and administrative tasks.
+
+**Key Features:**
+- User authentication
+- Hostel listing management
+- Booking request workflow
+- Admin management features
+- REST API structure for future frontend integration
+
+**Tech Stack:** Python · Django · REST APIs · SQLite/MySQL · Git
+
+---
+
+### 📘 EduLink GH — Tutor Discovery and Booking Platform
+
+A Java client-server platform that helps students discover tutors, manage learning sessions, and interact with verified tutors.
+
+**Key Features:**
+- Student, tutor, and administrator roles
+- Tutor discovery and session booking
+- Email verification and registration workflow
+- Simulated Mobile Money payment
+- Ratings, feedback, notifications, and software updates
+- Central backend with shared MySQL database
+
+**Tech Stack:** Java · JavaFX · Spring Boot · REST API · MySQL · Maven · Git
+
+---
+
+### 🌱 Agritech Engineering Hub
+
+A practical agricultural technology project focused on using engineering and software ideas to support local farming.
+
+**Key Features:**
+- Arduino-powered automated fish-feeding system
+- Aquaponics and sustainable agriculture concepts
+- Website support for showcasing projects and prototypes
+
+**Tech Stack:** Arduino · Web Development · Sustainable Agriculture
+
+---
+
+## 🎓 Education & Training
+
+**University of Cape Coast**  
+BSc Computer Science — Level 300, In Progress
+
+**Relevant Coursework:**  
+Data Structures · Database Systems · Web Technologies · Computer Networks · Operating Systems · Software Engineering · Discrete Mathematics
+
+**ALX Professional Foundations Programme**  
+Completed
+
+---
+
+## 💼 Experience
+
+### Independent Internet Services  
+**Internet Services Operator — Ghana**
+
+- Operate a Starlink-based internet service and data bundle business.
+- Manage customer subscriptions, payments, and service communication.
+- Configure Wi-Fi access and provide basic troubleshooting for connectivity and device issues.
+
+### Agboga Music  
+**Artist Manager & Digital Content Support — Kibi, Ghana**
+
+- Coordinated promotion and creative planning for an emerging artist.
+- Shot and edited promotional videos for digital campaigns.
+- Managed music distribution to platforms such as Spotify and Apple Music.
+
+### Asaase Mines  
+**Supervisor — Kibi, Ghana**
+
+- Coordinated daily excavation activities and assigned work priorities.
+- Recorded recovered gold and ensured secure delivery for processing.
+- Maintained operational oversight to support accountability and reduce losses.
+
+### Koo N Koo Electricals  
+**Sales Assistant — Kumasi, Ghana**
+
+- Assisted customers with product selection, purchases, returns, and complaints.
+- Processed transactions accurately and checked product availability.
+- Built positive customer relationships through clear communication and practical support.
+
+---
+
+## 🧑🏽‍🤝‍🧑🏽 Leadership & Community
+
+- **Mines All Stars — Team Captain**  
+  Helped coordinate training, match preparation, discipline, teamwork, and communication.
+
+- **Community Technology Support — Volunteer**  
+  Help people troubleshoot smartphones, software installation, account recovery, and common device issues.
+
+---
+
+## 📜 Certificates
+
+- ALX Professional Foundations Programme — ALX Africa
+- Python from Zero to Hero — Beginner Level, Udemy
+- Python from Zero to Hero — Intermediate Level, Udemy
+- Hack Network PCs — Udemy
+- Certificate of Achievement — Agritech Engineering Hub, Environmental Protection Agency
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kasben-madeit&show_icons=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Kasben-madeit" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kasben-madeit&layout=compact" alt="Top Languages" />
 </p>
 
 ---
 
-<!-- ====== CONTACT ====== -->
+## 🌐 Let’s Connect
 
-<h3>Let’s connect</h3>
-
-<p>
+<p align="center">
   <a href="mailto:boforiasare@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/benjamin-ofori-asare-6195a2375/">LinkedIn</a> ·
-  <a href="https://sites.google.com/view/thebenjamins/home">Portfolio</a>
+  <a href="https://sites.google.com/view/thebenjamins/home">Portfolio</a> ·
+  <a href="https://github.com/Kasben-madeit">GitHub</a>
 </p>
 
 ---
