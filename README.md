@@ -21,14 +21,14 @@
 <h2 align="center">Computer Science student focused on Python backend development, APIs, databases, and secure software systems.</h2>
 
 <p align="center">
-  <em>Level 300 BSc Computer Science student · ALX Professional Foundations graduate · interested in backend engineering, IT support, and cybersecurity.</em>
+  <em>Level 400 BSc Computer Science student · ALX Professional Foundations graduate · interested in backend engineering, IT support, and cybersecurity.</em>
 </p>
 
 ---
 
 ## 👨🏽‍💻 About Me
 
-I am **Ofori Asare Benjamin**, a Level 300 **BSc Computer Science** student at the **University of Cape Coast**.
+I am **Ofori Asare Benjamin**, a Level 400 **BSc Computer Science** student at the **University of Cape Coast**.
 
 I am interested in backend software development, cybersecurity, and practical technology solutions. I mainly work with **Python, Django, REST APIs, databases, Git, Linux, and Java-based systems**. I enjoy building systems that solve real problems, especially projects involving authentication, user management, databases, admin dashboards, and deployment workflows.
 
@@ -135,7 +135,7 @@ A practical agricultural technology project focused on using engineering and sof
 ## 🎓 Education & Training
 
 **University of Cape Coast**  
-BSc Computer Science — Level 300, In Progress
+BSc Computer Science — Level 400, In Progress
 
 **Relevant Coursework:**  
 Data Structures · Database Systems · Web Technologies · Computer Networks · Operating Systems · Software Engineering · Discrete Mathematics
@@ -189,6 +189,7 @@ Completed
 
 ## 📜 Certificates
 
+- [Google AI Professional Certificate — Google / Coursera](https://coursera.org/verify/professional-cert/VFUE28OAMWXK)
 - ALX Professional Foundations Programme — ALX Africa
 - Python from Zero to Hero — Beginner Level, Udemy
 - Python from Zero to Hero — Intermediate Level, Udemy
